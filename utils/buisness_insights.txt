@@ -1,0 +1,29 @@
+
+INSIGHTMART - BUSINESS ANALYSIS REPORT
+
+1. OVERALL PERFORMANCE
+Total Sales: $2,297,200.86
+Total Profit: $286,397.02
+
+2. CATEGORY ANALYSIS
+Technology generates the highest sales and profit.
+Furniture has relatively low profit compared to its sales.
+
+3. DISCOUNT ANALYSIS
+10% discount has the highest average profit.
+50% discount has the lowest average profit.
+Higher discounts are associated with lower average profit.
+
+4. REGIONAL ANALYSIS
+West generates the highest total profit.
+Central generates the lowest total profit.
+
+5. PRODUCT ANALYSIS
+Canon imageCLASS 2200 is the highest-profit product.
+Cubify CubeX Double Head Print has the highest product loss.
+
+6. AREAS FOR FURTHER INVESTIGATION
+- High-discount transactions
+- Loss-making products
+- Furniture profitability
+- Central region performance
